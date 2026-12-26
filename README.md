@@ -32,3 +32,6 @@ Create a Pipeline job (Pipeline script from SCM, `Jenkinsfile`), enable
 "GitHub hook trigger for GITScm polling", and add a GitHub webhook to
 `<tunnel-url>/github-webhook/`. Docker Hub login uses the Jenkins credential with ID `dockerhub`.
 Demo: passing build 
+ 
+Docker Hub: https://hub.docker.com/r/hadiajmal/assignment-portal 
+Screenshots: [lab-final-evidence.pdf](screenshots/lab-final-evidence.pdf) 
