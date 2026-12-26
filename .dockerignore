@@ -1,0 +1,13 @@
+.git
+.github
+jenkins
+venv
+__pycache__
+.pytest_cache
+data
+reports
+report.json
+test-report.json
+Dockerfile
+compose.yaml
+Jenkinsfile
