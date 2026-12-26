@@ -31,3 +31,4 @@ docker run -d --name jenkins-final -u root -p 8080:8080 -v jenkins_final_home:/v
 Create a Pipeline job (Pipeline script from SCM, `Jenkinsfile`), enable
 "GitHub hook trigger for GITScm polling", and add a GitHub webhook to
 `<tunnel-url>/github-webhook/`. Docker Hub login uses the Jenkins credential with ID `dockerhub`.
+Demo: passing build 
